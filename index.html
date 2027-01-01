@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GUARDDOG Community First Project — From the Creator of FlipOrFlop</title>
-  <meta name="description" content="100% free, donation-supported community apps including GUARD DOG and FlipOrFlop. Zero ads, zero subscriptions." />
+  <meta name="description" content="100% free, tip-supported community apps including GUARD DOG and FlipOrFlop. Local-only device storage, zero ads, zero subscriptions." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     html { scroll-behavior: smooth; }
@@ -37,7 +37,7 @@
       Free, Helpful Apps.<br class="hidden sm:inline" /> Built for Real Life.
     </h1>
     <p class="mx-auto mt-4 max-w-xl text-sm text-zinc-400 sm:text-base">
-      Every app in the GUARDDOG Community First Project is 100% free with zero paywalls and zero ads—kept alive purely by optional coffee donations from people who find them useful.
+      Every app in the GUARDDOG Community First Project is 100% free with zero paywalls, zero ads, and local-only device storage—supported purely by optional coffee tips.
     </p>
     <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
       <a href="#apps" class="rounded-full bg-white px-6 py-3 text-sm font-bold text-zinc-950 hover:bg-zinc-200">
@@ -45,7 +45,7 @@
       </a>
       <a href="https://buy.stripe.com/eVqfZgaDKdMJ2OQ1WZ4Ni00" target="_blank" rel="noopener"
          class="rounded-full border border-amber-500/50 bg-amber-500/10 px-6 py-3 text-sm font-bold text-amber-300 hover:bg-amber-500/20">
-        ☕ Buy a Coffee / Donate
+        ☕ Buy a Coffee / Tip
       </a>
     </div>
   </section>
@@ -64,11 +64,12 @@
           </div>
           <h3 class="text-xl font-extrabold text-white">GUARD DOG</h3>
           <p class="mt-2 text-sm text-zinc-300">
-            Emergency recording &amp; deterrent aid. One tap records video/audio in 8-second cloud chunks, logs GPS, triggers a loud siren/strobe, offers stealth blackout mode, and includes a hold-to-dial 911 pill plus calm AI witness readouts.
+            Offline-ready PWA emergency recording &amp; deterrent aid with local-only device storage. Logs GPS locally, triggers a loud siren/strobe, offers stealth blackout mode, and includes a hold-to-dial 911 pill (US/North America) plus witness readouts.
           </p>
         </div>
         <div class="mt-6 flex flex-wrap gap-2">
-          <a href="YOUR_GUARD_DOG_URL_HERE" target="_blank" rel="noopener"
+          <!-- TODO: Replace href with your live GUARD DOG PWA URL -->
+          <a href="#apps"
              class="rounded-xl bg-red-600 px-4 py-2 text-xs font-bold text-white hover:bg-red-500">
             Open App
           </a>
@@ -83,18 +84,19 @@
         <div>
           <div class="mb-3 flex items-center justify-between">
             <span class="rounded-full bg-zinc-800 px-2.5 py-0.5 text-xs font-semibold text-zinc-300">Utility</span>
-            <span class="text-xs font-medium text-emerald-400">Live</span>
+            <span class="text-xs font-medium text-emerald-400">Current Hub</span>
           </div>
           <h3 class="text-xl font-extrabold text-white">FlipOrFlop</h3>
           <p class="mt-2 text-sm text-zinc-400">
-            Our original web app that started it all. Fast, simple, and free to try right from your phone browser.
+            Our original web app that started it all. You are currently viewing the fliporflopapp.app hub—no separate app URL is linked here to avoid a self-redirect loop.
           </p>
         </div>
         <div class="mt-6">
-          <a href="https://fliporflopapp.app" target="_blank" rel="noopener"
-             class="inline-block rounded-xl bg-zinc-100 px-4 py-2 text-xs font-bold text-zinc-950 hover:bg-white">
-            Visit fliporflopapp.app
-          </a>
+          <!-- TODO: Swap to a separate FlipOrFlop URL once deployed off the hub -->
+          <span aria-disabled="true"
+                class="inline-block cursor-default rounded-xl border border-zinc-700 bg-zinc-800/80 px-4 py-2 text-xs font-bold text-zinc-300">
+            You&apos;re Here (fliporflopapp.app)
+          </span>
         </div>
       </article>
 
@@ -123,23 +125,23 @@
     <div class="rounded-2xl border border-amber-500/30 bg-amber-500/5 p-6 text-center sm:p-10">
       <h2 class="text-2xl font-extrabold text-white">Keep These Apps 100% Free</h2>
       <p class="mx-auto mt-2 max-w-lg text-sm text-zinc-300">
-        No ads. No locked features. If GUARD DOG, FlipOrFlop, or any future tool helped you out, consider chipping in a quick coffee donation via Stripe to help cover hosting and store developer fees.
+        No ads. No locked features. If GUARD DOG, FlipOrFlop, or any future tool helped you out, consider an optional coffee tip via Stripe. Tips are non-promissory and do not buy monitoring, legal advice, or priority dispatch.
       </p>
 
       <div class="mt-6 flex flex-col items-center justify-center gap-5 sm:flex-row">
         <a href="https://buy.stripe.com/eVqfZgaDKdMJ2OQ1WZ4Ni00" target="_blank" rel="noopener"
            class="inline-block rounded-full bg-amber-400 px-7 py-3 text-sm font-extrabold text-zinc-950 hover:bg-amber-300">
-          ☕ Donate Any Amount (Stripe)
+          ☕ Tip Any Amount (Stripe)
         </a>
         <div class="flex flex-col items-center">
-          <img src="qr_eVqfZgaDKdMJ2OQ1WZ4Ni00.png" alt="Scan to pay Stripe donation QR code"
+          <img src="qr_eVqfZgaDKdMJ2OQ1WZ4Ni00.png" alt="Scan to open Stripe coffee tip link"
                class="h-32 w-32 rounded-2xl border border-zinc-700 shadow-lg" />
-          <span class="mt-1.5 text-[11px] text-zinc-400">Scan to donate</span>
+          <span class="mt-1.5 text-[11px] text-zinc-400">Scan to tip</span>
         </div>
       </div>
 
       <p class="mt-4 text-xs text-zinc-400">
-        Optional &amp; one-time. All donations go directly toward keeping these tools free and online.
+        Optional &amp; voluntary. Redirects back to <code class="text-zinc-300">https://fliporflopapp.app/#thank-you</code> after checkout.
       </p>
     </div>
   </section>
@@ -151,37 +153,37 @@
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-5">
         <h3 class="font-bold text-white">Emergency &amp; Lawful Use Disclaimer</h3>
         <p class="mt-2 text-xs leading-relaxed text-zinc-400">
-          GUARD DOG is a personal safety and evidence-recording aid—it is <strong>not</strong> a 911 dispatch service, law enforcement agency, or guarantee of personal safety. Always call 911 directly in an emergency. Recording laws vary by state and country; you are solely responsible for complying with local consent and privacy laws when recording audio or video.
+          GUARD DOG is a personal safety and local recording aid—it is <strong>not</strong> a 911 dispatch service, law enforcement agency, legal advice service, or guarantee of personal safety. 911 is specific to the US/North America; always contact local emergency services directly in an emergency. Recording laws vary by jurisdiction; you are solely responsible for complying with local consent and privacy laws.
         </p>
       </div>
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-5">
         <h3 class="font-bold text-white">Privacy Policy</h3>
         <p class="mt-2 text-xs leading-relaxed text-zinc-400">
-          We do not sell personal data or run third-party ad trackers. When you use GUARD DOG, camera, microphone, and GPS data are only accessed when you actively trigger recording and are uploaded strictly for your own incident vault and share link.
+          We do not sell personal data or run third-party ad trackers. Recordings, contacts, and GPS logs stay locally on your device (such as browser local storage or IndexedDB).
         </p>
       </div>
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-5">
         <h3 class="font-bold text-white">Data Retention &amp; Deletion</h3>
         <p class="mt-2 text-xs leading-relaxed text-zinc-400">
-          Uploaded incident clips and GPS logs are stored solely for your access and sharing. To request deletion of your saved data, email <a href="mailto:fliporflopapp.app@gmail.com" class="text-zinc-200 underline">fliporflopapp.app@gmail.com</a> with your incident link or account email and we will remove it promptly.
+          Because clips and logs are stored locally on your device, clearing your browser or app storage removes them directly. For support or questions about this hub, email <a href="mailto:fliporflopapp.app@proton.me" class="text-zinc-200 underline">fliporflopapp.app@proton.me</a>.
         </p>
       </div>
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-5">
-        <h3 class="font-bold text-white">Terms of Use &amp; Donations</h3>
+        <h3 class="font-bold text-white">Terms of Use &amp; Voluntary Tips</h3>
         <p class="mt-2 text-xs leading-relaxed text-zinc-400">
-          All apps are provided "as is" without warranty of any kind. Coffee donations processed via Stripe are voluntary, optional, and non-refundable unless required by law. Donations do not purchase paid subscriptions or priority emergency services.
+          All apps are provided &ldquo;as is&rdquo; without warranty of any kind. Voluntary coffee tips processed via Stripe are optional, non-promissory, and non-refundable unless required by law. Tips do not purchase security monitoring, subscriptions, or priority emergency services.
         </p>
       </div>
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-5">
-        <h3 class="font-bold text-white">Age &amp; Donation Tax Notice</h3>
+        <h3 class="font-bold text-white">Age &amp; Tax Notice</h3>
         <p class="mt-2 text-xs leading-relaxed text-zinc-400">
-          These apps are intended for users ages 13 and older and do not knowingly collect data from children under 13. Voluntary coffee donations support hosting and development and are <strong>not</strong> tax-deductible charitable contributions.
+          These apps are intended for users ages 13 and older. Voluntary coffee tips are <strong>not</strong> tax-deductible charitable contributions.
         </p>
       </div>
       <div class="rounded-xl border border-zinc-800 bg-zinc-900/40 p-5">
         <h3 class="font-bold text-white">Contact &amp; Support</h3>
         <p class="mt-2 text-xs leading-relaxed text-zinc-400">
-          Questions, bug reports, or data deletion requests? Reach out to <a href="mailto:fliporflopapp.app@proton.me" class="text-zinc-200 underline">fliporflopapp.app@proton.me</a>. GUARDDOG Community First Project — from the creator of fliporflopapp.app.
+          Questions or bug reports? Reach out to <a href="mailto:fliporflopapp.app@proton.me" class="text-zinc-200 underline">fliporflopapp.app@proton.me</a>. GUARDDOG Community First Project — from the creator of fliporflopapp.app.
         </p>
       </div>
     </div>
@@ -192,7 +194,7 @@
     <div class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 text-center sm:p-8">
       <h2 class="text-2xl font-extrabold text-white">Thank You for Supporting Free Tools</h2>
       <p class="mx-auto mt-2 max-w-lg text-sm text-zinc-300">
-        Your donation helps keep GUARD DOG, FlipOrFlop, and future tools 100% free with zero ads and zero paywalls. We appreciate you!
+        Your optional tip helps keep GUARD DOG, FlipOrFlop, and future tools free with zero ads and zero paywalls.
       </p>
       <a href="#apps" class="mt-5 inline-block rounded-full bg-white px-6 py-2.5 text-sm font-bold text-zinc-950 hover:bg-zinc-200">
         Back to Apps
@@ -204,5 +206,6 @@
   <footer class="mt-10 border-t border-zinc-800 py-8 text-center text-xs text-zinc-500">
     <p>&copy; 2027 GUARDDOG Community First Project — From the creator of fliporflopapp.app. All rights reserved.</p>
   </footer>
+
 </body>
 </html>
